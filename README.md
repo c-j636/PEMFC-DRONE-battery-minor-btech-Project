@@ -1,3 +1,4 @@
+The first half of project was done in Priyanshu's laptop and second half was done by Chinmay jain on Krish's laptop due to my laptop being unserviceable at the time of work and hence forked the github into my github
 # ⚡ PEMFC Voltage-Efficiency Prediction — EDA & Stacked Ensemble Regression
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
